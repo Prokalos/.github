@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://prokalos.nl">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="Prokalos-white.svg">
-      <img src="Prokalos.svg" alt="Prokalos" width="380">
+      <source media="(prefers-color-scheme: dark)" srcset="Prokalos-logo-wit.svg">
+      <img src="Prokalos-logo.svg" alt="Prokalos" width="380">
     </picture>
   </a>
 </p>
