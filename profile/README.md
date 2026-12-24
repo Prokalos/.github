@@ -24,4 +24,4 @@ Prokalos wordt gemaakt door [Cyntax](https://cyntax.dev) in Deventer. Van dezelf
 - Pers: [logo's en een korte tekst](https://github.com/Prokalos/pers), of mail [info@prokalos.nl](mailto:info@prokalos.nl)
 - Lek gevonden: [kwetsbaarheid melden](https://prokalos.nl/kwetsbaarheid-melden)
 
-<sub>Het logo en het beeldmateriaal zijn van Cyntax. Wil je ze gebruiken? Mail ons vooraf.</sub>
+<sub>© Cyntax. Alle rechten voorbehouden. Het logo en het beeldmateriaal gebruiken mag alleen met onze toestemming. Mail ons vooraf.</sub>
